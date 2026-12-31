@@ -1,4 +1,4 @@
-# Readable Skill Badges for Limbus Company
+# Readable Skill Badges for Limbus Company (Updated for Dec 31 2026 patch)
 
 Replaces the ornament at the top right of skill portraits with a plain label, so you can tell skills apart at a glance:
 
