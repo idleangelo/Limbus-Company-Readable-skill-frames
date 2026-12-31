@@ -15,10 +15,7 @@ Only the frames for skills 1, 2 and 3 were edited.
 Limbus Company's [terms of service](https://limbuscompany.com/terms-of-service/) (Article 10) forbid modifying the game and allow penalties up to a permanent ban. This mod changes two of the game's files. It only changes how the badges look, but there is no official permission for it. **Use it at your own risk.**
 
 ## Supported version
-
-Steam version of the game, build **27648395**. To see your build, right-click Limbus Company in Steam and open **Properties > Updates**.
-
-The installer checks your files first. If they don't match this build, it stops and changes nothing. A game update can remove the badges, and a new release of the mod is then needed.
+A game update can remove the badges, and a new release of the mod is then needed.
 
 ## Install
 
