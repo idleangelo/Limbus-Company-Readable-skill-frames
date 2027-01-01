@@ -29,6 +29,8 @@ You need about 500 MB of free disk space.
 2. Download the zip from this repository's [Releases](https://github.com/idleangelo/Limbus-Company-Readable-skill-frames/releases) page and extract it into Limbus Company Folder.
    
    On steam: right click limbus company -> Manage -> Browse local files.
+
+   The `Readable Skill Badges` folder should sit right next to `LimbusCompany.exe`.
 4. Open the `Readable Skill Badges` folder and double-click `Install.bat`.
 
 Keep the folder afterwards. It holds the backup of your original files.
