@@ -8,6 +8,8 @@ Replaces the ornament at the top right of skill portraits with a plain label, so
 
 Only the frames for skills 1, 2 and 3 were edited.
 
+[Youtube Video demo ](https://youtu.be/pJXHJKnUOVc)
+
 ![Skill portraits in battle with 1, 2 and EX badges](images/skill-badges.png)
 
 ## Read this first: ban risk
