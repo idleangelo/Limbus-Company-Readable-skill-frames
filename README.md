@@ -22,9 +22,8 @@ A game update can remove the badges, and a new release of the mod is then needed
 You need about 500 MB of free disk space.
 
 1. Close Limbus Company.
-2. Download the zip from this repository's **Releases** page and extract it.
-3. Drag the `Readable Skill Badges` folder into your Limbus Company game folder, the one that contains `LimbusCompany_Data`. In Steam: right-click the game, then **Manage > Browse local files**.
-4. Open the `Readable Skill Badges` folder and double-click `Install.bat`.
+2. Download the zip from this repository's **Releases** page and extract it into Limbus Company Folder. In Steam: right-click the game, then **Manage > Browse local files**.
+3. Open the `Readable Skill Badges` folder and double-click `Install.bat`.
 
 Keep the folder afterwards. It holds the backup of your original files.
 
@@ -50,11 +49,6 @@ If replacing a file fails, the installer puts your originals back. If a file is 
 Windows may warn you about a downloaded `.bat` file. Read the scripts before you decide to run them.
 
 ## Known limits
-
-- Another kind of skill may show EX if the game reuses the skill 3 frame for it.
-- The LimtoChess battle screen keeps the old ornaments.
-- EX can be hard to read on the smallest icons.
-- The badge takes the skill's color, because the game tints the whole frame.
 - It doesn't work through mod managers or LimbusModLoader.
 
 ## Credits
