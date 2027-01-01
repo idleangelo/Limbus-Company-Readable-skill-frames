@@ -14,8 +14,12 @@ Only the frames for skills 1, 2 and 3 were edited.
 
 Limbus Company's [terms of service](https://limbuscompany.com/terms-of-service/) (Article 10) forbid modifying the game and allow penalties up to a permanent ban. This mod changes two of the game's files. It only changes how the badges look, but there is no official permission for it. **Use it at your own risk.**
 
+I am using this on my main account. I am willing to risk losing everything if the account gets flagged. I really just want to be able to read the skills. I will immediately stop updating and archive the mod if that happens.
+<img width="699" height="173" alt="image" src="https://github.com/user-attachments/assets/567fda5e-13b6-429c-9826-c892d0d1f8a7" />
+
+
 ## Supported version
-A game update can remove the badges, and a new release of the mod is then needed.
+A game update can remove the badges, and a new release of the mod is then needed. (untested, will update Jan 7)
 
 ## Install
 
