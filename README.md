@@ -26,7 +26,7 @@ A game update can remove the badges, and a new release of the mod is then needed
 You need about 500 MB of free disk space.
 
 1. Close Limbus Company.
-2. Download the zip from this repository's **Releases** page and extract it into Limbus Company Folder. In Steam: right-click the game, then **Manage > Browse local files**.
+2. Download the zip from this repository's [Releases](https://github.com/idleangelo/Limbus-Company-Readable-skill-frames/releases) page and extract it.
 3. Open the `Readable Skill Badges` folder and double-click `Install.bat`.
 
 Keep the folder afterwards. It holds the backup of your original files.
